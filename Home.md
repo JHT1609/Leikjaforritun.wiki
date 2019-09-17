@@ -1,3 +1,0 @@
-Euphoria Wiki
-
-prufa
