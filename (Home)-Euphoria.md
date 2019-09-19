@@ -1,4 +1,5 @@
 # Euphoria 
+Það er leikurinn sem við erum að gera þetta er top down, tile map og dungen crawler leikur sem gerist í kjalara sem er í kastala
 
 ## Nemendur
 Tumi Thorberg Jónsson og Jóhannes Helgi Tómasson
