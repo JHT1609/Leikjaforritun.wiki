@@ -1,3 +1,5 @@
 # GDD fyrir Euphoria
 
-### [GDD Skjal](https://nam.inna.is/api/Attachment/DownloadAttachment/1664597/3?student=1)
+### [GDD Skjal](https://docs.google.com/document/d/1ThnyYSXToWf04p4VGzbXd-ItmsCRu1QA32F9RpIHsUY)
+
+
