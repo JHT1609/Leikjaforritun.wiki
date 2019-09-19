@@ -1,5 +1,5 @@
 # GDD fyrir Euphoria
 
-### [GDD Skjal](https://docs.google.com/document/d/1ThnyYSXToWf04p4VGzbXd-ItmsCRu1QA32F9RpIHsUY)
+### [GDD Skjal](https://github.com/JHT1609/Leikjaforritun/blob/master/Game%20Design%20Document%20Template%20(Recovered).pdf)
 
 
