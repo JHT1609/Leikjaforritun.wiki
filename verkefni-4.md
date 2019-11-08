@@ -1,5 +1,5 @@
 ## Tími mælingarnar
-[clockify]()
+[clockify](https://clockify.me/bookmarks/5dc5d2dbd1f7b05531d1194d)
 
 ***
 
