@@ -9,7 +9,7 @@
 ***
 
 ## Videó af leik
-[video]()
+[video](https://www.youtube.com/watch?v=_UIp85aHFe8)
 
 ***
 
