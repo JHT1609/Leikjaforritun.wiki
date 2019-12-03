@@ -5,3 +5,4 @@
 3. [Saga Leiks](https://github.com/JHT1609/Leikjaforritun/wiki/Saga-Leiks)
 4. [V0.3](https://github.com/JHT1609/Leikjaforritun/wiki/V0.3)
 5. [V0.4](https://github.com/JHT1609/Leikjaforritun/wiki/V0.4)
+6. [V0.5](https://github.com/JHT1609/Leikjaforritun/wiki/V0.5)
